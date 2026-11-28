@@ -3,6 +3,12 @@
 
 Changelog:
 
+v1.14.6.27:
+
+- **Gem roll tables tidied.** The Master Tables folder is gone: *Gem Generation by Level* is at the top of the compendium (without its trailing full stop), and the Level 1–20 and SRD Generation tables are in order.
+- French: Gilgalad's corrections to the translation file.
+- Ships Axecleft's Tools 9.75: no more `InteractionLayer` deprecation warning at Foundry startup. Reported by Gilgalad.
+
 v1.14.6.26:
 
 - **Merchants that take one currency** (Axecleft's Shop 1.40, suggested by Seph): in a merchant's GM shop settings, **Coins it takes** can be any coins, the standard coins only, or one of D35E's custom currencies (such as *Minted Geld*). With a custom currency, prices show and are paid in whole coins of it, and what the merchant buys he pays in it too. See MERCHANT-GENERATOR-CHANGELOG.md.
