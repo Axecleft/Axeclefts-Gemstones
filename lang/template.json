@@ -1634,6 +1634,8 @@
  "How each tool works, in your web browser.": "",
  "Thanks for using Axecleft's Tool Suite! Come and say hello, ask for help or suggest an idea on Discord; Patreon keeps the modules free.": "",
  "Active in this world:": "",
+ "Up to date": "",
+ "Update available: {version}": "",
  "Show this when Foundry starts": "",
  "You can change this later: Configure Settings → any Axecleft module → Axecleft's Tool Suite.": "",
  "Axecleft's Tool Suite": "",
@@ -1705,5 +1707,9 @@
  "No object matches the ticked lists.": "",
  "No premade piece at value {level} on the ticked lists.": "",
  "Tick at least one list and one construction.": "",
- "How many different items are in stock.": ""
+ "How many different items are in stock.": "",
+ "__ axecleft-tools.js (lists, 9.77)": "",
+ "Add a row to the table. Rows without a name are ignored.": "",
+ "Edit the tables on the other pages like any journal table.": "",
+ "Only a GM can open the lists journal.": ""
 }
