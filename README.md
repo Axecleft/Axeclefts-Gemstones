@@ -3,6 +3,12 @@
 
 Changelog:
 
+v1.14.6.29:
+
+- **Money changers** (Merchant Generator 7.99, shop sheet 1.44; suggested by Seph): a merchant can change coins for the players: any currency it takes, at its own rate, less a fee, set in its sheet's GM settings. The new **Money changer** shop type has no stock and only changes money (5% fee; it never runs out of coins).
+- **Shop name** (Merchant Generator 7.99; suggested by Seph): the Merchant tab has a Shop name field beside Name. Leave it blank for a random name that fits the shop; the dice button rolls both.
+- Shop sheet 1.43: the Pick a pocket and haggling buttons show the Trading as character's skill bonus (Sleight of Hand, Diplomacy, Intimidate, Bluff).
+
 v1.14.6.27:
 
 - **Gem roll tables tidied.** The Master Tables folder is gone: *Gem Generation by Level* is at the top of the compendium (without its trailing full stop), and the Level 1–20 and SRD Generation tables are in order.
